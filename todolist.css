@@ -58,7 +58,25 @@ ul li {
     margin-left: 0px;
     list-style: none;
     padding-bottom: 2px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
     
+}
+ul li button{
+    background-color: rgb(173, 167, 165);
+    border: none;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+ul li button:hover{
+    cursor: pointer;
+}
+ul li span {
+    flex: 1;
+    white-space: nowrap;       
+    overflow: hidden;          
+    text-overflow: ellipsis;  
 }
 
 .task{
