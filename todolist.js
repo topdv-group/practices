@@ -1,6 +1,15 @@
+
 const input = document.querySelector("input");
 const list = document.querySelector(".list-items");
 const button = document.querySelector("button");
+
+input.addEventListener("keydown",(e)=>{
+
+    if(e.key==="Enter"){
+        button.click();
+    }
+
+});
 
 button.addEventListener("click", () => {
     if (input.value === "") return;
@@ -24,3 +33,4 @@ button.addEventListener("click", () => {
 
     input.value = "";
 });
+
