@@ -13,7 +13,10 @@ button.addEventListener("click", () => {
     const delbutton = document.createElement("button");
     delbutton.textContent = "×";
 
-    // assemble correctly
+    delbutton.addEventListener("click",()=>{
+        li.remove(li);
+    });
+    
     li.appendChild(text);
     li.appendChild(delbutton);
 
