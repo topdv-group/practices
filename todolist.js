@@ -3,6 +3,13 @@ const input = document.querySelector("input");
 const list = document.querySelector(".list-items");
 const button = document.querySelector("button");
 
+let savedTasks = loadFromStorage();
+
+savedTasks.forEach(element => {
+    
+});
+
+
 input.addEventListener("keydown",(e)=>{
 
     if(e.key==="Enter"){
@@ -10,6 +17,7 @@ input.addEventListener("keydown",(e)=>{
     }
 
 });
+
 
 button.addEventListener("click", () => {
     if (input.value === "") return;
@@ -34,3 +42,14 @@ button.addEventListener("click", () => {
     input.value = "";
 });
 
+// to pull from storage
+function loadFromStorage(){
+    const data = localStorage.getItem("tasks");
+    data = [{
+        
+    }];
+    if(!data) return [];
+
+    return JSON.parse(data);
+    
+}
